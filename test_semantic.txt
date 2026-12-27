@@ -1,0 +1,8 @@
+int main() {
+    int a, b, a;
+    int c, main;
+    a = 10;
+    d = a + 1;
+    while (x < 5) { c = main + 1; }
+    return z;
+}
